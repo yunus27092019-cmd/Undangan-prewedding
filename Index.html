@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Prewedding - Alif & Melayani</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #4b2c20, #a47c45, #d6c29e);
+      background-size: 400% 400%;
+      animation: grad 12s ease infinite;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    @keyframes grad {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      text-align: center;
+      padding: 50px 20px;
+      animation: fadeIn 2s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 38px;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    .names {
+      font-size: 28px;
+      margin: 15px 0;
+      font-weight: 600;
+    }
+
+    .date {
+      font-size: 22px;
+      margin-top: 5px;
+      opacity: 0.9;
+    }
+
+    .jawa-motif {
+      width: 80%;
+      max-width: 350px;
+      opacity: 0.2;
+      margin: 25px auto;
+      animation: fadeIn 3s ease;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.12);
+      padding: 20px;
+      border-radius: 18px;
+      backdrop-filter: blur(5px);
+      width: 85%;
+      max-width: 450px;
+      margin: 25px auto;
+      animation: fadeIn 2.5s ease-out;
+    }
+
+    audio {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <audio id="music" autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_6b2e3a7f6f.mp3?filename=romantic-ambient-110397.mp3" type="audio/mp3">
+  </audio>
+
+  <script>
+    document.addEventListener("click", () => {
+      const music = document.getElementById("music");
+      music.play();
+    });
+  </script>
+
+  <div class="container">
+    <img class="jawa-motif" src="https://i.imgur.com/4a5m6Nk.png" alt="motif jawa" />
+
+    <h1>Undangan Prewedding</h1>
+
+    <div class="names">Alif Rivky Saputra<br>&<br>Melayani</div>
+
+    <div class="card">
+      <p>Dengan penuh rasa syukur, kami mengundang Anda untuk hadir dalam momen prewedding kami.</p>
+      <h2>Tanggal Acara:</h2>
+      <div class="date">13 Desember 2025</div>
+    </div>
+  </div>
+
+</body>
+</html>
